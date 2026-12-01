@@ -71,18 +71,18 @@ n,fecha,hora,id,propiedad,tipo,formato,grupo,tipo_grupo,miembros,estado,enlace_p
 70,2026-11-28,16:00,V6,Casa en Fraccionamiento Viñedos,Venta,Collage,"Ventas Carretera a tlacote, Viñedos, Sonterra, Centro Queretaro y más",Zona / vecinal,12000,Publicada,https://www.facebook.com/groups/2670647253170682/posts/4876770025891716/,0
 71,2026-11-28,16:20,R12,Terreno comercial sobre Carretera 57,Renta,Collage,RENTA Y VENTADE BODEGAS Y NAVES INDUSTRIALES EN QUERÉTARO Y ALREDEDORES,Comercial e inversión,13000,Publicada,https://www.facebook.com/groups/1059161448663654/posts/1837718874141237/,0
 72,2026-11-28,16:40,V14,Departamento en Altos Juriquilla,Venta,Collage,"Ventas Refugio, Zibatá, Altozano, Juriquilla, Zakia y alrededores",Zona / vecinal,23000,Publicada,https://www.facebook.com/groups/1346494212971162/posts/2264185611202013/,0
-73,2026-11-28,19:00,V3,Departamento en Milenio III (Camino Real de Carretas),Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
-74,2026-11-28,19:20,V5,Departamento en Valle de Santiago (anuncio 1 de 2),Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
-75,2026-11-28,19:40,V24,"Casa en Puerta Real, Corregidora",Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Pendiente,,0
-76,2026-11-28,20:00,R9,Casa amueblada en Fraccionamiento San Miguel,Renta,Collage,Rentas en Querétaro,Solo renta,39000,Pendiente,,0
-77,2026-11-28,20:20,R5,Consultorio en Momentum Centro Sur,Renta,Collage,Rentas Querétaro,Solo renta,41000,Pendiente,,0
-78,2026-11-28,20:40,R4,"Departamento en Luma City, Milenio III",Renta,Collage,"Venta, Renta de propiedades: Mirador, Res. del Parque, Milenio, Zen Life",Zona / vecinal,1000,Pendiente,,0
-79,2026-11-28,21:00,R13,"Casa en Encinos Residencial, El Marqués",Renta,Collage,Sendas Residencial El Marqués,Zona / vecinal,15000,Pendiente,,0
-80,2026-11-28,21:20,V6,Casa en Fraccionamiento Viñedos,Venta,Collage,"Hacienda Viñedos 2 Compra, Venta, intercambios.",Zona / vecinal,5000,Pendiente,,0
-81,2026-11-28,21:40,V23,Casa en Tejeda,Venta,Collage,Ventas corregidora Tejeda candiles jardines negreta jacal paseos del bosque,Zona / vecinal,32000,Pendiente,,0
-82,2026-11-28,22:00,V25,Casa en Puerta Navarra,Venta,Collage,"Querétaro Norte (santa rosa, Buenavista, Montenegro,Pinto,Jofrito,PieD Gall",Zona / vecinal,6000,Pendiente,,0
-83,2026-11-28,22:20,V22,"Departamento de lujo en Be Grand Contadero, CDMX",Venta,Collage,"Casas, Departamentos en Venta y Renta CDMX, df. Inmuebles Ciudad de México",Ciudad de México,193000,Pendiente,,0
-84,2026-11-28,22:40,V9,Terreno comercial en San Juan del Río,Venta,Collage,Venta Terrenos e Inmuebles San Juan del Río Qro.,Zona / vecinal,20000,Pendiente,,0
+73,2026-12-01,00:15,V3,Departamento en Milenio III (Camino Real de Carretas),Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Publicada,https://www.facebook.com/groups/1335622259818024/posts/29550207951266077/,0
+74,2026-12-01,00:24,V5,Departamento en Valle de Santiago (anuncio 1 de 2),Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Publicada,https://www.facebook.com/groups/6985331944903693/posts/28509560165387560/,0
+75,2026-12-01,00:28,V24,"Casa en Puerta Real, Corregidora",Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Publicada,https://www.facebook.com/groups/1618049765469920/posts/2164800400794851/,0
+76,2026-12-01,00:35,R9,Casa amueblada en Fraccionamiento San Miguel,Renta,Collage,Rentas en Querétaro,Solo renta,39000,Publicada,https://www.facebook.com/groups/1215014375572194/posts/2487875628286056/,0
+77,2026-12-01,00:42,R5,Consultorio en Momentum Centro Sur,Renta,Collage,Rentas Querétaro,Solo renta,41000,Publicada,https://www.facebook.com/groups/1262820057390639/posts/3051184818554145/,0
+78,2026-12-01,00:48,R4,"Departamento en Luma City, Milenio III",Renta,Collage,"Venta, Renta de propiedades: Mirador, Res. del Parque, Milenio, Zen Life",Zona / vecinal,1000,Publicada,https://www.facebook.com/groups/1036367424974045/posts/1539441934666589/,0
+79,2026-12-01,21:00,R13,"Casa en Encinos Residencial, El Marqués",Renta,Collage,Sendas Residencial El Marqués,Zona / vecinal,15000,Omitida,,0
+80,2026-12-01,01:01,V6,Casa en Fraccionamiento Viñedos,Venta,Collage,"Hacienda Viñedos 2 Compra, Venta, intercambios.",Zona / vecinal,5000,Publicada,https://www.facebook.com/groups/2610549639011846/posts/29448200168153429/,0
+81,2026-12-01,01:08,V23,Casa en Tejeda,Venta,Collage,Ventas corregidora Tejeda candiles jardines negreta jacal paseos del bosque,Zona / vecinal,32000,Publicada,https://www.facebook.com/groups/3276227159316811/posts/4702705046669008/,0
+82,2026-12-01,22:00,V25,Casa en Puerta Navarra,Venta,Collage,"Querétaro Norte (santa rosa, Buenavista, Montenegro,Pinto,Jofrito,PieD Gall",Zona / vecinal,6000,Omitida,,0
+83,2026-12-01,01:31,V22,"Departamento de lujo en Be Grand Contadero, CDMX",Venta,Collage,"Casas, Departamentos en Venta y Renta CDMX, df. Inmuebles Ciudad de México",Ciudad de México,193000,Publicada,https://www.facebook.com/groups/1371854372869014/posts/29336766052617804/,0
+84,2026-12-01,01:37,V9,Terreno comercial en San Juan del Río,Venta,Collage,Venta Terrenos e Inmuebles San Juan del Río Qro.,Zona / vecinal,20000,Publicada,https://www.facebook.com/groups/2582859518560888/posts/3767549063425255/,0
 85,2026-11-29,13:00,V6,Casa en Fraccionamiento Viñedos,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
 86,2026-11-29,13:20,R13,"Casa en Encinos Residencial, El Marqués",Renta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
 87,2026-11-29,13:40,V25,Casa en Puerta Navarra,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Pendiente,,0

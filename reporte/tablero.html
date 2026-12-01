@@ -155,12 +155,12 @@
   </div>
 
   <div class="md-band wa" data-kind="wa">
-    <div class="md-band-head"><span class="md-kind">Medido</span><p>Clics reales al enlace de WhatsApp de cada publicación, contados por short.io.</p></div>
+    <div class="md-band-head"><span class="md-kind">Medido</span><p>Clics reales al enlace de cada publicación, contados por short.io.</p></div>
   <section class="md-sec" id="whatsapp">
-    <h2>Contactos por WhatsApp</h2>
-    <p class="md-note">Cada publicación lleva su propio enlace de WhatsApp. Aquí contamos cuántas personas lo abrieron, por propiedad y por grupo.</p>
+    <h2>Clics en los enlaces</h2>
+    <p class="md-note">Cada publicación lleva su propio enlace en el primer comentario. Aquí contamos cuántas personas lo abrieron, por propiedad y por grupo.</p>
     <div class="md-reach">
-      <div class="md-tile"><p class="md-eyebrow">Clics al enlace de WhatsApp</p><p class="v" data-draw="clics-total" data-source="resumen" data-field="clics" data-row="0">—</p></div>
+      <div class="md-tile"><p class="md-eyebrow">Clics al enlace</p><p class="v" data-draw="clics-total" data-source="resumen" data-field="clics" data-row="0">—</p></div>
       <div class="md-tile"><p class="md-eyebrow">Publicaciones con al menos un clic</p><p class="v" data-draw="clics-posts" data-source="resumen" data-field="posts_con_clics" data-row="0">—</p></div>
     </div>
     <div class="md-two">
@@ -193,7 +193,7 @@
       <div style="grid-column:span 2"><h3 class="md-eyebrow">Campaña por propiedad (UTM)</h3><ul class="md-rank" data-draw="est-campana" data-source="estadisticas"></ul></div>
     </div>
     <ul class="md-notes">
-      <li>Un clic es alguien que abrió WhatsApp desde la publicación. El mensaje ya trae escrita la propiedad y el grupo, así que también se reconoce en el chat.</li>
+      <li>Un clic es alguien que abrió el enlace de la publicación. No sabemos desde aquí si después escribió por WhatsApp.</li>
       <li>Los clics y las estadísticas vienen de short.io y se actualizan al terminar cada tanda de publicaciones. Fuente «volanteo-digital» identifica los clics que llegan por nuestros enlaces.</li>
     </ul>
   </section>
@@ -310,13 +310,13 @@ dash.calc('por_propiedad',{inputs:['publicaciones'],title:'Avance por propiedad'
   return [...m.values()].map(p=>({...p,avance:Math.round(p.publicadas/p.total*100)})).sort((a,b)=>(b.avance-a.avance)||(a.formato==='Reel'?-1:1)-(b.formato==='Reel'?-1:1)||(b.total-a.total));
 }});
 
-dash.calc('clics_propiedad',{inputs:['publicaciones'],title:'Clics por propiedad',description:'Clics al enlace de WhatsApp de cada propiedad, sumando todos sus grupos.',fn:(publicaciones)=>{
+dash.calc('clics_propiedad',{inputs:['publicaciones'],title:'Clics por propiedad',description:'Clics al enlace de cada propiedad, sumando todos sus grupos.',fn:(publicaciones)=>{
   const m=new Map();
   for(const r of publicaciones){const p=m.get(r.id)||{id:r.id,propiedad:r.propiedad,clics:0};p.clics+=Number(r.clics)||0;m.set(r.id,p);}
   return [...m.values()].sort((a,b)=>b.clics-a.clics||a.id.localeCompare(b.id));
 }});
 
-dash.calc('clics_grupo',{inputs:['publicaciones'],title:'Clics por grupo',description:'Clics al enlace de WhatsApp desde cada grupo, con las publicaciones ya hechas ahí.',fn:(publicaciones)=>{
+dash.calc('clics_grupo',{inputs:['publicaciones'],title:'Clics por grupo',description:'Clics al enlace desde cada grupo, con las publicaciones ya hechas ahí.',fn:(publicaciones)=>{
   const m=new Map();
   for(const r of publicaciones){const g=m.get(r.grupo)||{grupo:r.grupo,publicaciones:0,clics:0};if(r.estado==='Publicada'||r.estado==='En aprobación')g.publicaciones++;g.clics+=Number(r.clics)||0;m.set(r.grupo,g);}
   return [...m.values()].filter(g=>g.clics>0).sort((a,b)=>b.clics-a.clics).slice(0,10);

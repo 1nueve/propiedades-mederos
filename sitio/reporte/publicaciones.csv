@@ -117,12 +117,12 @@ n,fecha,hora,id,propiedad,tipo,formato,grupo,tipo_grupo,miembros,estado,enlace_p
 116,2026-11-30,19:00,V12,"Departamento con jardín privado en Kaoba, Juriquilla",Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
 117,2026-11-30,19:20,V14,Departamento en Altos Juriquilla,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
 118,2026-11-30,19:40,V4,Local comercial en Hacienda La Cruz,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Pendiente,,0
-119,2026-12-01,13:00,V23,Casa en Tejeda,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
-120,2026-12-01,13:20,V25,Casa en Puerta Navarra,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
-121,2026-12-01,13:40,V2,Casa en El Mirador,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Pendiente,,0
-122,2026-12-01,19:00,V11,"Departamento con roof garden en Kaoba, Juriquilla",Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
-123,2026-12-01,19:20,V24,"Casa en Puerta Real, Corregidora",Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
-124,2026-12-01,19:40,V13,Casa en Cumbres del Cimatario,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Pendiente,,0
+119,2026-12-01,23:00,V23,Casa en Tejeda,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Publicada,https://www.facebook.com/groups/6985331944903693/posts/28520592690950974/,0
+120,2026-12-01,13:20,V25,Casa en Puerta Navarra,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Omitida,,0
+121,2026-12-01,23:07,V2,Casa en El Mirador,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Publicada,https://www.facebook.com/groups/1618049765469920/posts/2165773160697575/,0
+122,2026-12-01,23:12,V11,"Departamento con roof garden en Kaoba, Juriquilla",Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Publicada,https://www.facebook.com/groups/1335622259818024/posts/29561643543455851/,0
+123,2026-12-02,00:03,V24,"Casa en Puerta Real, Corregidora",Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Publicada,https://www.facebook.com/groups/6985331944903693/posts/28521054350904808/,0
+124,2026-12-02,00:08,V13,Casa en Cumbres del Cimatario,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Publicada,https://www.facebook.com/groups/1618049765469920/posts/2165815340693357/,0
 125,2026-12-02,13:00,V25,Casa en Puerta Navarra,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
 126,2026-12-02,13:20,R5,Consultorio en Momentum Centro Sur,Renta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
 127,2026-12-02,13:40,V20,Oficina en Luma Capital,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Pendiente,,0

@@ -86,11 +86,11 @@ n,fecha,hora,id,propiedad,tipo,formato,grupo,tipo_grupo,miembros,estado,enlace_p
 85,2026-11-29,13:00,V6,Casa en Fraccionamiento Viñedos,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
 86,2026-11-29,13:20,R13,"Casa en Encinos Residencial, El Marqués",Renta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
 87,2026-11-29,13:40,V25,Casa en Puerta Navarra,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Pendiente,,0
-88,2026-11-29,14:00,R4,"Departamento en Luma City, Milenio III",Renta,Collage,"Vecinos Milenio III, Querétaro",Zona / vecinal,26000,Pendiente,,0
-89,2026-11-29,14:20,V5,Departamento en Valle de Santiago (anuncio 1 de 2),Venta,Collage,Ventas Ciudad Del Sol valle de Santiago l ll lll,Zona / vecinal,31000,Pendiente,,0
+88,2026-12-03,13:04,R4,"Departamento en Luma City, Milenio III",Renta,Collage,"Vecinos Milenio III, Querétaro",Zona / vecinal,26000,Publicada,https://www.facebook.com/groups/2836051286490482/posts/29341822992153284/,0
+89,2026-12-03,13:11,V5,Departamento en Valle de Santiago (anuncio 1 de 2),Venta,Collage,Ventas Ciudad Del Sol valle de Santiago l ll lll,Zona / vecinal,31000,Publicada,https://www.facebook.com/groups/815165559709581/posts/1848437136382413,0
 90,2026-11-29,14:40,V24,"Casa en Puerta Real, Corregidora",Venta,Collage,Ventas El pueblito Corregidora Querétaro,Zona / vecinal,48000,Pendiente,,0
-91,2026-11-29,15:00,V22,"Departamento de lujo en Be Grand Contadero, CDMX",Venta,Collage,Asesores Inmobiliarios Profesionales CDMX,Ciudad de México,99000,Pendiente,,0
-92,2026-11-29,15:20,V18,"Terreno en Zibatá, Privada Ágata",Venta,Collage,VENTA Y RENTA DE CASAS EN ZIBATA UN LUGAR UNICO EN QUERETARO,Zona / vecinal,2000,Pendiente,,0
+91,2026-12-03,13:16,V22,"Departamento de lujo en Be Grand Contadero, CDMX",Venta,Collage,Asesores Inmobiliarios Profesionales CDMX,Ciudad de México,99000,En aprobación,https://www.facebook.com/groups/2263772197177216/posts/4745774452310299/,0
+92,2026-12-03,13:23,V18,"Terreno en Zibatá, Privada Ágata",Venta,Collage,VENTA Y RENTA DE CASAS EN ZIBATA UN LUGAR UNICO EN QUERETARO,Zona / vecinal,2000,Publicada,https://www.facebook.com/groups/1843233445943271/posts/4559564170976838/,0
 93,2026-11-29,15:40,V13,Casa en Cumbres del Cimatario,Venta,Collage,Ventas y servicios Col. Cimatario Qro.,Sin dato,,Pendiente,,0
 94,2026-11-29,16:00,V2,Casa en El Mirador,Venta,Collage,"Compra-Venta El Mirador, Zen House, Residencial del Parque, Adara, Qro",Zona / vecinal,8000,Pendiente,,0
 95,2026-11-29,16:20,V4,Local comercial en Hacienda La Cruz,Venta,Collage,"Los héroes, Hda la cruz, Marqués del rio, libertadores. VENTAS",Zona / vecinal,16000,Pendiente,,0
@@ -129,8 +129,8 @@ n,fecha,hora,id,propiedad,tipo,formato,grupo,tipo_grupo,miembros,estado,enlace_p
 128,2026-12-02,19:04,R5,Consultorio en Momentum Centro Sur,Renta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Publicada,https://www.facebook.com/groups/6985331944903693/posts/28530968969913346/,0
 129,2026-12-02,19:12,V13,Casa en Cumbres del Cimatario,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Publicada,https://www.facebook.com/groups/1335622259818024/posts/29572200309066841/,0
 130,2026-12-02,19:40,V21,Locales comerciales en Torre Vista Hermosa,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Pendiente,,0
-131,2026-12-03,13:00,V24,"Casa en Puerta Real, Corregidora",Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
-132,2026-12-03,13:20,R9,Casa amueblada en Fraccionamiento San Miguel,Renta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
+131,2026-12-03,12:52,V24,"Casa en Puerta Real, Corregidora",Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Publicada,https://www.facebook.com/groups/1335622259818024/posts/29581220688164803/,0
+132,2026-12-03,12:58,R9,Casa amueblada en Fraccionamiento San Miguel,Renta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Publicada,https://www.facebook.com/groups/6985331944903693/posts/28539827439027499/,0
 133,2026-12-03,19:00,V21,Locales comerciales en Torre Vista Hermosa,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
 134,2026-12-03,19:20,V4,Local comercial en Hacienda La Cruz,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
 135,2026-12-04,13:00,V20,Oficina en Luma Capital,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0

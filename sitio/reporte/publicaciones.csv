@@ -100,11 +100,11 @@ n,fecha,hora,id,propiedad,tipo,formato,grupo,tipo_grupo,miembros,estado,enlace_p
 99,2026-12-03,19:15,V9,Terreno comercial en San Juan del Río,Venta,Collage,Casas en venta Querétaro,Solo venta,11000,Publicada,https://www.facebook.com/groups/1618049765469920/posts/2167683620506529/,0
 100,2026-12-04,13:28,R4,"Departamento en Luma City, Milenio III",Renta,Collage,MILENIO III #ComercioLocal,Zona / vecinal,5000,Publicada,https://www.facebook.com/groups/3878820655491917/posts/43251981964415630/,0
 101,2026-11-29,20:20,R13,"Casa en Encinos Residencial, El Marqués",Renta,Collage,"RENTA DE CUARTOS, DEPAS, CASAS EN VILLAS, COLINAS SENDAS, LA PIEDAD Y ALRED",Zona / vecinal,5000,Pendiente,,0
-102,2026-11-29,20:40,V5,Departamento en Valle de Santiago (anuncio 1 de 2),Venta,Collage,"Vecinos Valle De Santiago III, Ciudad Del Sol, Querétaro, Sin Censura",Zona / vecinal,10000,Pendiente,,0
+102,2026-12-04,19:15,V5,Departamento en Valle de Santiago (anuncio 1 de 2),Venta,Collage,"Vecinos Valle De Santiago III, Ciudad Del Sol, Querétaro, Sin Censura",Zona / vecinal,10000,Publicada,https://www.facebook.com/groups/3685523795014731/posts/5034915896742174/,0
 103,2026-12-03,19:33,V6,Casa en Fraccionamiento Viñedos,Venta,Collage,Casas en Venta y Renta solo Sonterra Queretaro,Zona / vecinal,3000,Publicada,https://www.facebook.com/groups/1039821987127380/posts/1644001886709384/,0
-104,2026-11-29,21:20,V22,"Departamento de lujo en Be Grand Contadero, CDMX",Venta,Collage,"Venta, Renta Y Compra De Inmuebles CDMX",Ciudad de México,14000,Pendiente,,0
-105,2026-11-29,21:40,V18,"Terreno en Zibatá, Privada Ágata",Venta,Collage,"Casas y Terrenos Zakia, Zibatá, Refugio, Zarú, Juriquilla y Querétaro.",Zona / vecinal,6000,Pendiente,,0
-106,2026-11-29,22:00,V13,Casa en Cumbres del Cimatario,Venta,Collage,"Ventas vista alegre, Lázaro cárdenas, loma linda, colinas del Cimatario",Sin dato,,Pendiente,,0
+104,2026-12-04,19:23,V22,"Departamento de lujo en Be Grand Contadero, CDMX",Venta,Collage,"Venta, Renta Y Compra De Inmuebles CDMX",Ciudad de México,14000,Publicada,https://www.facebook.com/groups/844610532736669/posts/2482818322249207/,0
+105,2026-12-04,19:31,V18,"Terreno en Zibatá, Privada Ágata",Venta,Collage,"Casas y Terrenos Zakia, Zibatá, Refugio, Zarú, Juriquilla y Querétaro.",Zona / vecinal,6000,Publicada,https://www.facebook.com/groups/1312129202974987/posts/2354872598700637/,0
+106,2026-12-04,19:40,V13,Casa en Cumbres del Cimatario,Venta,Collage,"Ventas vista alegre, Lázaro cárdenas, loma linda, colinas del Cimatario",Sin dato,,Publicada,https://www.facebook.com/groups/3379435548949290/posts/5856036507955836/,0
 107,2026-11-29,22:20,V2,Casa en El Mirador,Venta,Collage,"El mirador, Zenhouse, Adara, Alleza, Residencial del parque,Zenlife,Provénz",Zona / vecinal,3000,Pendiente,,0
 108,2026-11-29,22:40,R9,Casa amueblada en Fraccionamiento San Miguel,Renta,Collage,"Loarca, Paseos de San Miguel, Hacienda Mompani, VENTAS NOTICIAS Y MÁS",Zona / vecinal,11000,Pendiente,,0
 109,2026-11-30,13:00,V14,Departamento en Altos Juriquilla,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
@@ -135,8 +135,8 @@ n,fecha,hora,id,propiedad,tipo,formato,grupo,tipo_grupo,miembros,estado,enlace_p
 134,2026-12-03,19:08,V4,Local comercial en Hacienda La Cruz,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Publicada,https://www.facebook.com/groups/1335622259818024/posts/29584092054544333/,0
 135,2026-12-04,13:02,V20,Oficina en Luma Capital,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Publicada,https://www.facebook.com/groups/6985331944903693/posts/28551521491191427/,0
 136,2026-12-04,13:07,V21,Locales comerciales en Torre Vista Hermosa,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Publicada,https://www.facebook.com/groups/1335622259818024/posts/29593311863622352/,0
-137,2026-12-04,19:00,V20,Oficina en Luma Capital,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
-138,2026-12-04,19:20,V2,Casa en El Mirador,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
+137,2026-12-04,19:02,V20,Oficina en Luma Capital,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Publicada,https://www.facebook.com/groups/1335622259818024/posts/29596198096667062/,0
+138,2026-12-04,19:09,V2,Casa en El Mirador,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Publicada,https://www.facebook.com/groups/6985331944903693/posts/28554393340904242/,0
 139,2026-12-05,13:00,V2,Casa en El Mirador,Venta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
 140,2026-12-05,13:20,V4,Local comercial en Hacienda La Cruz,Venta,Collage,"Venta y renta de casas, locales y departamentos en Querétaro y alrededores",General venta y renta,2000,Pendiente,,0
 141,2026-12-05,19:00,R9,Casa amueblada en Fraccionamiento San Miguel,Renta,Collage,CASAS Y DEPARTAMENTOS EN VENTA Y RENTA EN QUERETARO,General venta y renta,55000,Pendiente,,0
